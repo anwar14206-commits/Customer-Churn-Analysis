@@ -1,0 +1,5 @@
+tenure_group,Customers,Churned,Churn_Rate
+0-12 Months,3195,1366,42.75
+13-24 Months,488,144,29.51
+25-48 Months,937,150,16.01
+49-72 Months,2423,195,8.05
